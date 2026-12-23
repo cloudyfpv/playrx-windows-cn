@@ -1,4 +1,4 @@
-# Play RX 0.9.3.43 简体中文汉化版
+# Play RX 简体中文汉化版
 
 Windows 版 **Play RX** 的简体中文汉化安装包。Play RX 用普通 USB WiFi 网卡接收模拟图传与 HDZero 数字图传画面，本仓库提供界面和安装程序均已汉化的版本。
 
@@ -6,7 +6,10 @@ Windows 版 **Play RX** 的简体中文汉化安装包。Play RX 用普通 USB W
 
 ## 下载
 
-- [`PlayRX-Setup-0.9.3.43-汉化版.exe`](PlayRX-Setup-0.9.3.43-汉化版.exe) — 完整汉化安装包（约 4.5 MB）
+- [`PlayRX-Setup-0.9.3.74-汉化版.exe`](PlayRX-Setup-0.9.3.74-汉化版.exe) — 最新完整汉化安装包（0.9.3.74，约 4.7 MB）
+- [`PlayRX-Setup-0.9.3.43-汉化版.exe`](PlayRX-Setup-0.9.3.43-汉化版.exe) — 上一版汉化安装包（0.9.3.43，约 4.5 MB）
+
+也可在 [Releases](https://github.com/cloudyfpv/playrx-zh-cn/releases) 页面下载带版本号的发布附件。
 
 ## 安装
 
@@ -19,12 +22,13 @@ Windows 版 **Play RX** 的简体中文汉化安装包。Play RX 用普通 USB W
 
 ## 汉化内容
 
-- **应用界面**：主界面、实时画面、机位、画面节点、网卡与扫描、设置、日志等全部用户可见文案
+- **应用界面**：主界面、实时画面、机位、画面节点、网卡与扫描、设置、日志、更新内容等全部用户可见文案
 - **状态与提示**：扫描状态、锁定状态、USB 检测报告、错误提示、操作反馈等
+- **更新日志**：`web/changelog.js` 中历次版本更新说明
 - **安装程序**：欢迎页、许可协议、安装位置、组件选择、安装进度、完成页等 NSIS 界面文案
-- 基于原版 `PlayRX-Setup-0.9.3.43.exe` 制作，约 4,400 个汉字
+- 0.9.3.74 基于原版 `PlayRX-Setup-0.9.3.74.exe` 制作，约 9,600 个汉字
 
-`web/` 目录保留了汉化后的界面源文件（`app.js`、`arx.js`、`index.html`、`pilot.html`），便于查阅翻译内容；安装包内已包含这些文件。
+`web/` 目录保留了最新版（0.9.3.74）汉化后的界面源文件（`app.js`、`arx.js`、`changelog.js`、`index.html`、`pilot.html`），便于查阅翻译内容；安装包内已包含这些文件。
 
 ## 说明
 
