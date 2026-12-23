@@ -26,7 +26,7 @@ Windows 版 **Play RX** 的简体中文汉化安装包。Play RX 用普通 USB W
 - **状态与提示**：扫描状态、锁定状态、USB 检测报告、错误提示、操作反馈等
 - **更新日志**：`web/changelog.js` 中历次版本更新说明
 - **安装程序**：欢迎页、许可协议、安装位置、组件选择、安装进度、完成页等 NSIS 界面文案
-- **应用图标**：原版 `PlayRX.exe` 未内嵌图标，桌面/开始菜单快捷方式会显示系统默认图标；0.9.3.74 汉化版已为 `PlayRX.exe` 注入琥珀色「RX」高清图标（16–256px 多尺寸），安装后快捷方式直接显示（图标预览见 [`playrx_icon.png`](playrx_icon.png)）
+- **应用图标**：原版 `PlayRX.exe` 未内嵌图标，桌面/开始菜单快捷方式会显示系统默认图标；0.9.3.74 汉化版已为 `PlayRX.exe` 注入琥珀色「RX」高清图标（16–256px 多尺寸，小尺寸单独优化清晰度），安装后快捷方式直接显示（见 [`playrx_icon.png`](playrx_icon.png) / [`playrx_icon.ico`](playrx_icon.ico)）
 - 0.9.3.74 基于原版 `PlayRX-Setup-0.9.3.74.exe` 制作，约 9,600 个汉字
 
 `web/` 目录保留了最新版（0.9.3.74）汉化后的界面源文件（`app.js`、`arx.js`、`changelog.js`、`index.html`、`pilot.html`），便于查阅翻译内容；安装包内已包含这些文件。
